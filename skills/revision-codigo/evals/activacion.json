@@ -1,0 +1,82 @@
+[
+  {
+    "query": "He terminado la rama feature/cuotas-fin-de-mes, que cambia cómo se prorratea la última cuota. Revísala contra main antes de que abra la PR y dime si ves algo que impida integrarla.",
+    "should_trigger": true
+  },
+  {
+    "query": "En esta PR de permisos solo quiero saber si un usuario de una organización puede llegar a ver datos de otra. El resto del código no me interesa.",
+    "should_trigger": false
+  },
+  {
+    "query": "Échale un ojo a mi PR, la 482. Toca el reintento de la cola y la transacción que guarda el recibo, y no me fío de lo que pasa si falla a medias.",
+    "should_trigger": true
+  },
+  {
+    "query": "Esta clase tiene 900 líneas y mucha duplicación. Extrae la parte común en pasos pequeños sin cambiar lo que hace.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Está listo para mergear lo que hay en esta rama? Son cuatro commits sobre el importador de CSV. Los tests pasan, pero los escribí con prisa.",
+    "should_trigger": true
+  },
+  {
+    "query": "Ya está revisado y aprobado de palabra. Redáctame la descripción de la PR con cómo probarlo y los riesgos.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this diff before I merge it. The cache key no longer includes the locale, and two call sites still pass it explicitly.",
+    "should_trigger": true
+  },
+  {
+    "query": "El test de integración de pagos falla una de cada diez veces en CI y no sabemos por qué. Encuentra la causa.",
+    "should_trigger": false
+  },
+  {
+    "query": "Mi compañera me ha pedido que le revise su cambio en el cálculo de descuentos. Ayúdame a hacer la revisión y a dejarle comentarios con fichero y línea.",
+    "should_trigger": true
+  },
+  {
+    "query": "El diff es correcto. Divídelo en commits separados: por un lado el arreglo con su test y por otro el cambio de documentación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Acabo de quitar la comprobación de lista vacía en report.py porque creo que es redundante. Mira el cambio, los llamadores y los tests y dime si de verdad lo es.",
+    "should_trigger": true
+  },
+  {
+    "query": "Acabo de heredar este repositorio de quince módulos. Dame una visión general de cómo está organizado y por dónde entra el tráfico.",
+    "should_trigger": false
+  },
+  {
+    "query": "Can you do a code review of the last three commits on this branch? I reworked the retry logic and added a timeout, and I want a second pair of eyes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Pasa el formateador del proyecto a los ficheros que he tocado y arregla los avisos del linter. No hace falta que mires la lógica.",
+    "should_trigger": false
+  },
+  {
+    "query": "Antes de pedir revisión al equipo quiero una pasada crítica sobre mis cambios de hoy en el módulo de facturación. Busca fallos, no me digas lo que está bien.",
+    "should_trigger": true
+  },
+  {
+    "query": "Revisa nuestra cobertura de tests en el módulo de cuotas y dime qué huecos importan de verdad para el próximo trimestre.",
+    "should_trigger": false
+  },
+  {
+    "query": "Compara esta rama con release/2.4 y señálame regresiones: casos que antes funcionaban y ahora no. Lo que dependa de código que no puedas ver, déjalo como duda.",
+    "should_trigger": true
+  },
+  {
+    "query": "Explícame qué hace esta expresión regular del validador de correos, que no consigo entenderla.",
+    "should_trigger": false
+  },
+  {
+    "query": "tengo un diff de unas 300 lineas en el servicio de notificaciones, lo miras y me dices que falla? sobre todo me preocupan los casos limite",
+    "should_trigger": true
+  },
+  {
+    "query": "En la revisión de ayer salieron tres hallazgos en checkout.py. Aplícalos tú: corrige el código y añade los tests que faltan.",
+    "should_trigger": false
+  }
+]

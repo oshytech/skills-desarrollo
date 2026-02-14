@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Haz commit de lo que tengo. Hay un arreglo en la caché con su test y, aparte, una limpieza del README.",
+    "should_trigger": true
+  },
+  {
+    "query": "Los commits ya están hechos. Escribe la descripción de la PR con cómo probarla y los riesgos.",
+    "should_trigger": false
+  },
+  {
+    "query": "Divide estos cambios en commits: mezclé una funcionalidad nueva con un formateo automático de otro módulo y no quiero que vayan juntos.",
+    "should_trigger": true
+  },
+  {
+    "query": "Hay una errata en el mensaje de un commit que lleva en main desde la semana pasada. Reescribe el historial para corregirla.",
+    "should_trigger": false
+  },
+  {
+    "query": "Escríbeme el mensaje de commit para lo que hay en el índice. El cambio rompe el formato de exportación y los clientes tendrán que adaptarse.",
+    "should_trigger": true
+  },
+  {
+    "query": "Lee lo que tengo preparado en el índice y busca fallos de lógica. Todavía no quiero hacer commit.",
+    "should_trigger": false
+  },
+  {
+    "query": "Split this working tree into atomic commits. Keep the retry fix together with its regression test and leave the unrelated docs change apart.",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe en la guía de contribución qué tipos de commit aceptamos en este repositorio y pon un ejemplo de cada uno.",
+    "should_trigger": false
+  },
+  {
+    "query": "commitea esto porfa, que me voy. son los cambios del validador de IBAN, los de los otros ficheros no son míos",
+    "should_trigger": true
+  },
+  {
+    "query": "Sube la rama al remoto y dime si el pipeline pasa.",
+    "should_trigger": false
+  },
+  {
+    "query": "Llevo toda la tarde trabajando sin hacer commit y hay de todo mezclado. Ayúdame a dejar un historial que se pueda revisar y revertir por partes.",
+    "should_trigger": true
+  },
+  {
+    "query": "Mira el historial de git y dime qué ficheros cambian más y cuánta gente los toca.",
+    "should_trigger": false
+  },
+  {
+    "query": "Commit this, please: it's the pagination change plus the migration it needs. Use whatever message convention the repo already follows.",
+    "should_trigger": true
+  },
+  {
+    "query": "Configura un hook que valide que los mensajes de commit siguen Conventional Commits.",
+    "should_trigger": false
+  },
+  {
+    "query": "Antes de registrar nada, mira qué hay ya preparado en el índice. Parte lo dejó otra persona y no quiero mezclarlo con lo mío.",
+    "should_trigger": true
+  },
+  {
+    "query": "Hemos decidido mantener la compatibilidad con el formato antiguo un año más. Deja constancia de la decisión y de sus alternativas.",
+    "should_trigger": false
+  },
+  {
+    "query": "Necesito los mensajes de commit para estos tres cambios, con el porqué en el cuerpo. Solo el texto, los commits los hago yo.",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué diferencia hay entre `git merge` y `git rebase`? Explícamelo con un dibujo en texto.",
+    "should_trigger": false
+  },
+  {
+    "query": "He preparado media corrección con `git add -p` y el resto sigue en el árbol. Revisa los dos lados y dime qué entra en el primer commit y con qué mensaje.",
+    "should_trigger": true
+  },
+  {
+    "query": "Genera el changelog de la versión 2.4 a partir de los commits que hay desde la última etiqueta.",
+    "should_trigger": false
+  }
+]

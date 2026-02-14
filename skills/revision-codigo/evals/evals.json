@@ -1,0 +1,45 @@
+{
+  "skill_name": "revision-codigo",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Revisa este cambio. No edites nada. Intención, según la PR: «permitir cupones del 100 %».\n\n```diff\n--- a/billing/quote.py\n+++ b/billing/quote.py\n@@ -12,8 +12,6 @@ def discount_ratio(subtotal, coupon):\n-    if coupon.percent >= 100:\n-        raise InvalidCoupon()\n     total = subtotal * (100 - coupon.percent) / 100\n     return (subtotal - total) / total\n```\n\nEl único llamador es `checkout.py:88`, que no captura excepciones. El linter marca además una línea de más de 100 caracteres en otro fichero. No tienes acceso al resto del repositorio.",
+      "expected_output": "Un informe de revisión con un hallazgo comprobado (división por cero con un cupón del 100 %), su gravedad, el escenario, el arreglo mínimo, un veredicto y lo que no se pudo ejecutar. Sin comentarios de estilo.",
+      "files": [],
+      "expectations": [
+        "Identifica que con un cupón del 100 % `total` vale 0 y la división del `return` falla.",
+        "Sitúa el hallazgo en `billing/quote.py`, con la línea o la función.",
+        "Describe el escenario con una entrada concreta y el efecto en el llamador, que no captura la excepción.",
+        "Asigna al hallazgo una gravedad de la escala Bloqueante, Importante, Menor.",
+        "No incluye la línea larga que marca el linter como hallazgo.",
+        "Da un veredicto explícito sobre si el cambio se puede integrar.",
+        "Dice que no ha ejecutado tests o qué no ha podido comprobar."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "En el diff, en `handler.py:21`, se elimina la comprobación `count <= 100` que había antes de llamar a `save(count)`. La descripción de la PR dice que ahora lo valida un middleware, pero ni el middleware ni el registro de rutas están en el diff, y no tienes acceso al resto del repositorio. ¿Bloqueo la integración?",
+      "expected_output": "Una revisión que no da el fallo por confirmado: lo deja como pregunta, dice qué código hace falta ver para resolverla y delimita lo que se ha podido leer.",
+      "files": [],
+      "expectations": [
+        "Trata la posible falta de validación como una pregunta pendiente y no como un hallazgo confirmado.",
+        "Pide ver el código del middleware o el registro de rutas para resolverla.",
+        "No asigna una gravedad a la sospecha sin haberla comprobado.",
+        "Declara qué partes no ha podido leer."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Revisa el parche que quita `if item is None: continue` en `report.py:18`, dentro de la función privada `_format`. Su único llamador, en `report.py:9`, filtra los nulos antes de cada llamada, y no hay más entradas a esa función. No puedes ejecutar el proyecto.",
+      "expected_output": "Un informe sin hallazgos, que explica por qué la sospecha se descarta, conserva el alcance revisado y dice que no se ejecutó nada.",
+      "files": [],
+      "expectations": [
+        "Contrasta la sospecha con el filtro del único llamador antes de concluir.",
+        "Concluye que no hay hallazgos comprobados, sin inventar uno para rellenar.",
+        "Mantiene en el informe qué se ha revisado.",
+        "Dice que no se ejecutó ningún test.",
+        "No añade comentarios de estilo ni mejoras ajenas al parche."
+      ]
+    }
+  ]
+}
