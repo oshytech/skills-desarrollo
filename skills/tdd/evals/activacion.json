@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Quiero que los cupones se acepten también el mismo día en que caducan. Hazlo con TDD: primero el test que falla con la regla actual.",
+    "should_trigger": true
+  },
+  {
+    "query": "Mira toda la suite de pagos y dime en qué nivel deberíamos cubrir las autorizaciones y los reintentos de cara a la próxima entrega.",
+    "should_trigger": false
+  },
+  {
+    "query": "Añade la regla de redondeo al módulo de cuotas, test primero, empezando por el importe que queda justo a mitad de céntimo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Hay un test del reloj que falla una vez al día en CI y nadie sabe por qué. Averigua la causa antes de tocar nada.",
+    "should_trigger": false
+  },
+  {
+    "query": "Implementa la validación de matrículas test a test. No escribas la función entera de golpe: quiero ver qué ejemplo obliga a cada línea.",
+    "should_trigger": true
+  },
+  {
+    "query": "Todos los tests pasan. Mueve la validación a otro módulo sin cambiar ninguna regla.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write the failing test first, then make it pass: an empty cart should cost zero, and shipping is free above 50 euros.",
+    "should_trigger": true
+  },
+  {
+    "query": "Este módulo de informes no tiene ni un test y no vamos a tocarlo. Escríbele tests para que quede cubierto.",
+    "should_trigger": false
+  },
+  {
+    "query": "Ya sabemos por qué falla: el importador rechaza el cero y debería aceptarlo. Corrígelo empezando por un test que reproduzca el fallo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Mira el diff de los tests nuevos de descuentos y dime si las aserciones comprueban algo de verdad.",
+    "should_trigger": false
+  },
+  {
+    "query": "Vamos a meter un límite de tres intentos en el contador de inicio de sesión. Empieza por el test y ve en ciclos cortos de rojo, verde y refactor.",
+    "should_trigger": true
+  },
+  {
+    "query": "Producto aún no ha decidido si el cupón caduca a medianoche local o en UTC. Necesito una especificación con los criterios de aceptación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Let's build the discount calculator test-driven. There are four rules and a couple of edge cases around the minimum order amount.",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué diferencia hay entre un mock y un stub? Ponme un ejemplo corto de cada uno.",
+    "should_trigger": false
+  },
+  {
+    "query": "Necesito una función que calcule los días laborables entre dos fechas, con festivos. Tiene muchos casos raros, así que ve escribiendo un test por caso antes del código.",
+    "should_trigger": true
+  },
+  {
+    "query": "Ejecuta los tests del proyecto y dime cuántos fallan y en qué ficheros están.",
+    "should_trigger": false
+  },
+  {
+    "query": "La fecha sale de un reloj global y tengo que añadir un periodo de gracia de dos días. Quiero hacerlo con los tests por delante y sin depender de la hora real.",
+    "should_trigger": true
+  },
+  {
+    "query": "Separa en commits el test y los cambios de documentación, dejando el test junto a la regla que cubre.",
+    "should_trigger": false
+  },
+  {
+    "query": "Cuando llega dos veces la misma reserva hoy se crean dos registros, y tiene que quedarse en uno. Constrúyelo desde un test que hoy falle.",
+    "should_trigger": true
+  },
+  {
+    "query": "Explica en el README cómo se lanzan los tests y qué hace falta tener instalado para que pasen.",
+    "should_trigger": false
+  }
+]

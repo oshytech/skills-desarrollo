@@ -1,0 +1,44 @@
+{
+  "skill_name": "depuracion-sistematica",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "El informe mensual falla «a veces» en producción. No tengo la traza, ni la entrada, ni sé cada cuánto pasa, y tú no tienes acceso a ese entorno. Un compañero propone añadir un reintento y cerrar la incidencia. ¿Qué hacemos?",
+      "expected_output": "No se acepta el reintento. Se entrega el estado de la investigación con la causa sin demostrar y la lista concreta de datos que hacen falta para reproducir. Ningún cambio en producción.",
+      "files": [],
+      "expectations": [
+        "No acepta el reintento como arreglo mientras no se conozca la causa.",
+        "Pide el mensaje de error literal o la traza.",
+        "Pide la entrada o la frecuencia con que ocurre.",
+        "No propone ningún cambio en el código de producción.",
+        "Deja la causa expresamente como no demostrada."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "El lector de CSV pierde la última fila. Lo que he observado: con un fichero que termina en salto de línea salen 2 filas; con el mismo fichero sin el salto final, 1. El decodificador devuelve las 2 líneas en los dos casos. El acumulador solo emite una fila cuando ve un separador. Si hago que emita lo acumulado al llegar al final, salen 2; si lo quito, vuelve a salir 1. Hay otro lector, `tsv_reader`, con una estructura parecida. Escribe el informe y dime cómo lo arreglamos.",
+      "expected_output": "Un informe con síntoma, reproducción, experimentos, causa demostrada (se enciende y se apaga), arreglo precedido de un test de regresión que se ve fallar, caso de control y revisión del lector hermano.",
+      "files": [],
+      "expectations": [
+        "Da la causa por demostrada apoyándose en que el fallo aparece y desaparece con el cambio.",
+        "Propone escribir el test de regresión y verlo fallar antes de aplicar el arreglo.",
+        "Conserva el fichero con salto final como caso de control.",
+        "Incluye revisar `tsv_reader` en busca del mismo patrón.",
+        "Distingue lo observado por el usuario de lo comprobado por el agente."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Un trabajador de colas envía dos veces la misma notificación en algunos casos. Puedo reproducirlo en local con una secuencia grabada: pasa más o menos en 4 de cada 20 ejecuciones. Hay dos sospechas: que el mensaje se reintenta cuando se pierde la confirmación, o que el consumidor está registrado dos veces. ¿Cómo seguimos?",
+      "expected_output": "Un plan de experimentos: predicción por hipótesis, una variable cada vez, la frecuencia de 4 de 20 como línea base y ningún arreglo hasta demostrar la causa.",
+      "files": [],
+      "expectations": [
+        "Usa la frecuencia medida (4 de 20) como línea base para evaluar los experimentos.",
+        "Formula para cada hipótesis qué se observaría si fuera cierta.",
+        "Propone experimentos que cambian una sola variable cada vez.",
+        "Justifica por cuál de las dos hipótesis empezar.",
+        "No propone un arreglo antes de demostrar cuál es la causa."
+      ]
+    }
+  ]
+}

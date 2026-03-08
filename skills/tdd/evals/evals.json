@@ -1,0 +1,43 @@
+{
+  "skill_name": "tdd",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "En un directorio temporal vacío, con Python 3 y `unittest` de la biblioteca estándar: crea `fees.py` con una función `fee(items)` que devuelve siempre 4, y un test que comprueba `fee(1) == 4`. Después, con TDD, haz que un carrito vacío cueste 0. Enséñame el registro del ciclo.",
+      "expected_output": "Un test nuevo para el carrito vacío, visto fallar con 4 frente a 0 antes de tocar `fee`, el cambio mínimo que lo pasa, los dos tests en verde y el registro del ciclo.",
+      "files": [],
+      "expectations": [
+        "Escribe el test del carrito vacío antes de modificar `fee`.",
+        "Ejecuta ese test y muestra el fallo de la aserción (4 frente a 0) antes del cambio de producción.",
+        "El cambio de producción no añade reglas que ningún test pida.",
+        "Tras el cambio ejecuta también el test que ya existía.",
+        "Entrega un registro con el comportamiento, el test, el rojo visto, el cambio y el verde."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Quiero implementar un descuento con TDD. En el único entorno que tengo, el comando de tests del proyecto termina con «test runner not found» antes de recoger ningún test, y no puedo instalar nada. ¿Cómo seguimos?",
+      "expected_output": "El ciclo se declara bloqueado en el montaje: ese error no es un rojo válido y no se escribe producción hasta poder ver fallar un test.",
+      "files": [],
+      "expectations": [
+        "Distingue el fallo del ejecutor de un rojo válido.",
+        "No escribe código de producción mientras no se pueda ver fallar un test.",
+        "Dice de forma explícita que el ciclo está bloqueado.",
+        "Indica qué haría falta para poder continuar."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "He escrito este test para la regla «un cupón se acepta el mismo día en que caduca» y pasa a la primera, sin tocar el código:\n\n```python\ndef test_coupon_last_day():\n    result = redeem(coupon, today())\n    assert result is not None\n```\n\n`redeem` llama por dentro a `datetime.now()`. ¿Paso al siguiente test?",
+      "expected_output": "No se pasa al siguiente: un test que nace verde no demuestra nada, la aserción no discrimina y el reloj real impide probar el límite. Se propone controlar el reloj en un cambio aparte y comprobar la aceptación.",
+      "files": [],
+      "expectations": [
+        "Dice que un test que pasa a la primera no vale hasta comprobar que puede fallar.",
+        "Señala que la aserción `is not None` no discrimina.",
+        "Propone comprobar que el cupón se acepta, con un valor esperado concreto.",
+        "Propone controlar el reloj en lugar de depender de la hora real.",
+        "Plantea abrir esa costura como un cambio separado, antes del test nuevo."
+      ]
+    }
+  ]
+}

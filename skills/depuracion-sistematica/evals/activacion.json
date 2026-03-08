@@ -1,0 +1,82 @@
+[
+  {
+    "query": "El endpoint de exportación devuelve un 500 solo en producción y solo con algunos clientes. En local no consigo que falle. Ayúdame a encontrar la causa.",
+    "should_trigger": true
+  },
+  {
+    "query": "Ya sabemos qué pasa: la función no contempla el cero. Corrígelo y añade el test.",
+    "should_trigger": false
+  },
+  {
+    "query": "a veces peta el job nocturno de conciliación, una de cada cinco noches o así, y en el log solo sale un timeout. no sé por dónde cogerlo",
+    "should_trigger": true
+  },
+  {
+    "query": "Revisa este diff y dime si ves algún fallo potencial antes de que lo integre.",
+    "should_trigger": false
+  },
+  {
+    "query": "This test passes locally but fails on CI about one run in ten. Why is this failing? I'd rather not just add a retry.",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué significa el error `ECONNRESET`? Solo quiero entender el mensaje, no hay que investigar nada.",
+    "should_trigger": false
+  },
+  {
+    "query": "Desde el despliegue del martes, algunos pedidos aparecen duplicados. No hemos tocado nada de pedidos. Encuentra el bug.",
+    "should_trigger": true
+  },
+  {
+    "query": "No conozco este proyecto. Explícame cómo está montado y qué hace cada módulo.",
+    "should_trigger": false
+  },
+  {
+    "query": "El lector de CSV pierde la última fila del fichero, pero no siempre. Tengo dos ficheros de ejemplo, uno que falla y otro que no.",
+    "should_trigger": true
+  },
+  {
+    "query": "Este método es ilegible. Simplifícalo sin cambiar su comportamiento.",
+    "should_trigger": false
+  },
+  {
+    "query": "Debug this: the report totals are off by a few cents for some customers, and I can't see a pattern.",
+    "should_trigger": true
+  },
+  {
+    "query": "Se nos escapan muchos fallos a producción. ¿Qué deberíamos testear mejor?",
+    "should_trigger": false
+  },
+  {
+    "query": "La aplicación va consumiendo memoria hasta que el orquestador la reinicia, más o menos cada seis horas. Necesito saber qué lo provoca antes de cambiar nada.",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe la guía de operación para cuando se cae el servicio de colas: qué mirar y cómo recuperarlo.",
+    "should_trigger": false
+  },
+  {
+    "query": "Funciona en mi máquina y en la de un compañero no: mismo commit, mismo comando, y a él le da un error de codificación al leer el fichero.",
+    "should_trigger": true
+  },
+  {
+    "query": "Añade trazas al módulo de pagos para tener más información en los logs de aquí en adelante.",
+    "should_trigger": false
+  },
+  {
+    "query": "Los usuarios dicen que el buscador «a veces no encuentra» productos que sí existen. No tengo más datos. ¿Cómo lo investigamos?",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Puede este fallo de validación usarse para ver pedidos de otros clientes? Revísalo desde seguridad.",
+    "should_trigger": false
+  },
+  {
+    "query": "Un test que llevaba meses en verde se ha puesto rojo hoy sin que nadie tocara ese módulo. Quiero entender por qué antes de arreglarlo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Esta consulta tarda ocho segundos porque le falta un índice. Dime qué índice hay que crear.",
+    "should_trigger": false
+  }
+]
