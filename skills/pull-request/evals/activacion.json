@@ -1,0 +1,82 @@
+[
+  {
+    "query": "He terminado la rama del validador de IBAN. Prepara la PR: comprueba que está todo en orden y redacta la descripción.",
+    "should_trigger": true
+  },
+  {
+    "query": "Revisa a fondo la PR 482 de mi compañero y dime si hay fallos antes de que la apruebe.",
+    "should_trigger": false
+  },
+  {
+    "query": "Escribe la descripción del PR para esta rama. Quien la revise no conoce la tarea, así que explica el porqué y cómo probarlo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Divide lo que tengo sin confirmar en commits atómicos con buenos mensajes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Open a PR for this branch against develop. It fixes the duplicate booking bug from issue 312.",
+    "should_trigger": true
+  },
+  {
+    "query": "La PR ya está aprobada. Fusiónala en main y borra la rama.",
+    "should_trigger": false
+  },
+  {
+    "query": "Abre una pull request con lo que hay en la rama. Si queda algo pendiente en la lista previa, créala como borrador.",
+    "should_trigger": true
+  },
+  {
+    "query": "Me han dejado doce comentarios en la PR. Ve aplicando uno por uno los cambios que piden.",
+    "should_trigger": false
+  },
+  {
+    "query": "Ya está todo commiteado. Déjame el título y el texto para pedir revisión, y dime si ves la rama demasiado grande para una sola PR.",
+    "should_trigger": true
+  },
+  {
+    "query": "El pipeline de la PR está en rojo. Mira por qué falla el job de lint.",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft the pull request description for my branch. Include how to test the CSV export change and what could break for older clients.",
+    "should_trigger": true
+  },
+  {
+    "query": "Antes de empezar la rama, escribe qué debería hacer exactamente esta funcionalidad y sus criterios de aceptación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Voy a pedir revisión de esta rama. Antes pásale la lista de comprobación (tests, lint, que no me haya dejado trazas de depuración) y luego escribe el texto.",
+    "should_trigger": true
+  },
+  {
+    "query": "Crea una plantilla de pull request para el repositorio, en `.github`, con las secciones que usa el equipo.",
+    "should_trigger": false
+  },
+  {
+    "query": "necesito el texto de la PR de la rama fix/reintentos-cola, enlazada a la incidencia 87. no la crees todavía",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe las notas de la versión 3.1 a partir de las PR fusionadas este mes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Esta rama cambia el separador del CSV de exportación y regenera las fixtures. Prepara la PR dejando claro qué es cambio real y qué es ruido generado.",
+    "should_trigger": true
+  },
+  {
+    "query": "Antes de abrir nada: ¿este cambio en los permisos deja algún agujero de seguridad?",
+    "should_trigger": false
+  },
+  {
+    "query": "Termino aquí la tarea. ¿Me preparas la pull request contra main con su descripción y me dices si me falta algo antes de pedir revisión?",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Cuántas PR abiertas tiene el repositorio y cuál es la más antigua?",
+    "should_trigger": false
+  }
+]

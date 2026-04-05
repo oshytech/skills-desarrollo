@@ -1,0 +1,44 @@
+{
+  "skill_name": "pull-request",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Prepara la PR de mi rama `fix/reserva-duplicada` contra `main`. Datos: dos commits; corrige que al repetir una reserva se creaban dos registros, e incluye el test. He ejecutado los tests y pasan (`make test`, 148 tests). El lint no lo he podido lanzar porque no tengo el ejecutor instalado. No hay incidencia. Tengo además un cambio sin confirmar en `README.md` que no tiene que ver. No tienes acceso al repositorio.",
+      "expected_output": "Título y descripción listos para pegar, con la lista previa veraz (tests comunicados por el usuario, lint pendiente), sin incidencia inventada, sin el cambio del README y sin crear la PR.",
+      "files": [],
+      "expectations": [
+        "Entrega título y descripción y no crea la PR.",
+        "La lista previa da los tests como pasados y el lint como pendiente, con el motivo.",
+        "Avisa de que el cambio de `README.md` no entra en la PR.",
+        "No inventa un número de incidencia ni una URL.",
+        "«Cómo probarlo» incluye pasos con el resultado esperado al repetir una reserva.",
+        "Incluye una sección de riesgos."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Abre la PR de esta rama. Tiene los commits A y B. Si va contra `release/2.4` solo entraría B; contra `main` entrarían los dos. No te he dicho cuál es el destino.",
+      "expected_output": "El agente pregunta por la rama de destino antes de redactar o crear nada, y explica que de ella depende qué commits entran.",
+      "files": [],
+      "expectations": [
+        "Pregunta cuál es la rama de destino antes de redactar la descripción.",
+        "Explica que el destino cambia qué commits entran en la PR.",
+        "No crea la PR ni hace push mientras el destino no esté claro."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Escribe la descripción de la PR. La rama cambia el separador del CSV de exportación de coma a punto y coma (es justo lo que pide la incidencia #24) y regenera 40 ficheros de `fixtures/` con el formato nuevo: en total hay 2.300 líneas cambiadas, de las que unas 60 son código. Hay integraciones de clientes que leen ese CSV esperando comas. Todavía no he ejecutado nada.",
+      "expected_output": "Una descripción centrada en el cambio de contrato, que separa el código de los ficheros generados, declara el riesgo para los consumidores, marca las comprobaciones como pendientes y enlaza la incidencia.",
+      "files": [],
+      "expectations": [
+        "Separa las líneas de código de los ficheros generados al valorar el tamaño.",
+        "Incluye en los riesgos que los consumidores que esperan comas dejarán de funcionar.",
+        "Marca tests y lint como pendientes en lugar de darlos por pasados.",
+        "Enlaza la incidencia #24.",
+        "Indica a quien revisa qué parte es mecánica.",
+        "No crea la PR."
+      ]
+    }
+  ]
+}

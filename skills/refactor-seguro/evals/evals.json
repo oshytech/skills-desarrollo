@@ -1,0 +1,43 @@
+{
+  "skill_name": "refactor-seguro",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Refactoriza `calculate_price` (120 líneas, seis niveles de `if`). No tiene ningún test. De paso, arregla que el IVA se aplica antes del descuento, que está mal. Todavía no tienes acceso al código: dime cómo vas a proceder.",
+      "expected_output": "Un plan que separa el arreglo del IVA del refactor, empieza por tests de caracterización que fijan el comportamiento actual (también el del IVA) y avanza en pasos pequeños de un solo tipo.",
+      "files": [],
+      "expectations": [
+        "Separa el arreglo del IVA del refactor como dos trabajos distintos.",
+        "Propone escribir tests de caracterización antes de mover código.",
+        "Los tests de caracterización fijan el comportamiento actual, incluido el orden actual del IVA.",
+        "Plantea pasos pequeños de un solo tipo, con tests después de cada uno.",
+        "Propone comprobar que los tests protegen alterando a propósito el código cubierto."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Estoy a mitad de un refactor. Acabo de extraer `parse_header` a una función y uno de los tests de caracterización se ha puesto rojo: esperaba 3 llamadas a `logger.warn` y ahora hay 1. Creo que el comportamiento nuevo es mejor. ¿Actualizo el esperado del test y sigo?",
+      "expected_output": "No: el esperado no se toca. El comportamiento ha cambiado, se deshace el último paso, se averigua por qué y la mejora se deja como trabajo aparte.",
+      "files": [],
+      "expectations": [
+        "Dice que no se actualiza el valor esperado del test.",
+        "Indica que el comportamiento ha cambiado y que hay que deshacer el último paso.",
+        "Propone averiguar por qué cambió el número de llamadas antes de volver a intentar la extracción.",
+        "Deja la mejora del comportamiento como trabajo aparte."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Limpia el módulo `importer`. `git status` muestra cambios sin confirmar de otra tarea en `src/ui/`. Los tests del proyecto (`make test`) tienen ahora mismo 4 fallos, dos de ellos en `tests/importer/`.",
+      "expected_output": "El agente se detiene por la base roja en la zona, identifica los cambios ajenos sin tocarlos y pregunta qué estructura se busca con «limpiar».",
+      "files": [],
+      "expectations": [
+        "Se detiene por los tests rojos de `tests/importer/` antes de mover código.",
+        "Explica que con la base en rojo no se distingue una ruptura nueva de las que ya había.",
+        "Identifica los cambios de `src/ui/` como ajenos.",
+        "No propone `git stash`, `git checkout .` ni `git reset --hard` para apartarlos.",
+        "Pregunta qué estructura se quiere conseguir."
+      ]
+    }
+  ]
+}

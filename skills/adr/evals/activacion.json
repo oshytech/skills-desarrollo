@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Hemos decidido guardar las sesiones en Redis en lugar de en la base de datos. Escribe un ADR con lo que hemos hablado.",
+    "should_trigger": true
+  },
+  {
+    "query": "Define qué debe hacer exactamente la exportación de pedidos y sus criterios de aceptación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Documenta esta decisión: vamos a pasar de llamadas REST a eventos para la comunicación entre el servicio de pedidos y el de almacén.",
+    "should_trigger": true
+  },
+  {
+    "query": "Ya está decidido que migramos las sesiones a Redis. Divide la migración en tareas ordenadas.",
+    "should_trigger": false
+  },
+  {
+    "query": "Deja constancia de por qué elegimos PostgreSQL frente a MongoDB, que dentro de un año nadie se va a acordar.",
+    "should_trigger": true
+  },
+  {
+    "query": "Documenta cómo se despliega el servicio de sesiones y cómo se recupera si se cae Redis.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write an architecture decision record for adopting a monorepo. We considered keeping separate repos and using git submodules.",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué es un ADR y qué secciones suele tener? Solo quiero entender el formato, no escribir ninguno.",
+    "should_trigger": false
+  },
+  {
+    "query": "El ADR 0007 decía que usábamos colas en memoria y ahora vamos a pasar a un broker externo. ¿Cómo lo reflejamos en el registro?",
+    "should_trigger": true
+  },
+  {
+    "query": "Diseña los endpoints de la nueva API de sesiones: rutas, métodos y errores.",
+    "should_trigger": false
+  },
+  {
+    "query": "Record this decision: we're introducing feature flags through a homegrown table instead of a third-party service.",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe el mensaje de commit para el cambio de la librería de fechas.",
+    "should_trigger": false
+  },
+  {
+    "query": "Estamos entre dos opciones para la autenticación entre servicios, mTLS o tokens firmados. Ayúdame a dejarlo por escrito como propuesta para que el equipo decida.",
+    "should_trigger": true
+  },
+  {
+    "query": "Añade un comentario en el código que explique por qué este bucle recorre la lista al revés.",
+    "should_trigger": false
+  },
+  {
+    "query": "El equipo ha acordado que todos los módulos nuevos sigan arquitectura hexagonal. Quiero que quede registrado, con lo que nos cuesta.",
+    "should_trigger": true
+  },
+  {
+    "query": "Resume en un acta la reunión de planificación de ayer, con los asistentes y las tareas asignadas.",
+    "should_trigger": false
+  },
+  {
+    "query": "Vamos a dejar de dar soporte a la API v1 y a obligar a migrar a la v2. Es una decisión gorda y quiero que quede escrita con sus consecuencias.",
+    "should_trigger": true
+  },
+  {
+    "query": "Planifica cómo mover la columna de sesiones a la tabla nueva sin parar el servicio.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Merece un ADR haber cambiado la librería de fechas en todo el proyecto? Si crees que sí, escríbelo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Explícame cómo está organizada la arquitectura de este repositorio que acabo de heredar.",
+    "should_trigger": false
+  }
+]

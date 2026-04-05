@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Refactoriza `OrderService`: tiene 900 líneas y mezcla validación, precios y persistencia. No puede cambiar nada de lo que hace.",
+    "should_trigger": true
+  },
+  {
+    "query": "Esta función calcula mal el IVA cuando hay descuento. Arréglala.",
+    "should_trigger": false
+  },
+  {
+    "query": "Limpia este código sin romper nada. No tiene casi tests, así que ve con cuidado.",
+    "should_trigger": true
+  },
+  {
+    "query": "Añade soporte para cupones acumulables en el cálculo de precios, con el test por delante.",
+    "should_trigger": false
+  },
+  {
+    "query": "Extrae esta clase en dos: una para leer el fichero y otra para interpretarlo. El comportamiento tiene que quedar idéntico.",
+    "should_trigger": true
+  },
+  {
+    "query": "No entiendo este módulo ni sé quién lo usa. Explícame cómo funciona antes de que decida qué hacer con él.",
+    "should_trigger": false
+  },
+  {
+    "query": "Simplifica esta función, que tiene seis niveles de `if` anidados. Los resultados deben ser exactamente los mismos.",
+    "should_trigger": true
+  },
+  {
+    "query": "Reescribe el importador desde cero en otro lenguaje.",
+    "should_trigger": false
+  },
+  {
+    "query": "Refactor this module so the HTTP client is injected instead of created inside. Behavior must stay the same.",
+    "should_trigger": true
+  },
+  {
+    "query": "Revisa este diff de un refactor que ha hecho un compañero y dime si ha cambiado algún comportamiento.",
+    "should_trigger": false
+  },
+  {
+    "query": "Clean this up without changing behavior: there are three copies of the same date-parsing block in the importer.",
+    "should_trigger": true
+  },
+  {
+    "query": "Pasa el formateador a todo el repositorio y sube el resultado.",
+    "should_trigger": false
+  },
+  {
+    "query": "Quiero mover la lógica de descuentos del controlador a su propio módulo antes de añadirle reglas nuevas. Solo el movimiento, sin tocar las reglas.",
+    "should_trigger": true
+  },
+  {
+    "query": "Esta consulta es lenta. Optimízala aunque cambie el orden de los resultados.",
+    "should_trigger": false
+  },
+  {
+    "query": "Renombra `process()` y sus variantes por todo el proyecto a nombres que digan lo que hacen. Se usa en muchos sitios, también desde la configuración.",
+    "should_trigger": true
+  },
+  {
+    "query": "Antes de tocar nada, dime qué tests le faltan a este módulo y cuáles son los más urgentes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Este código heredado funciona, pero no hay quien lo lea. Ya sé lo que hace y quién lo llama. Mejóralo por dentro, en pasos que pueda revisar uno a uno.",
+    "should_trigger": true
+  },
+  {
+    "query": "Vamos a adoptar arquitectura hexagonal en los módulos nuevos. Deja constancia de la decisión.",
+    "should_trigger": false
+  },
+  {
+    "query": "hay que partir este fichero de 2000 líneas en módulos. no puede cambiar nada de lo que hace porque no tenemos margen para regresiones",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué es el patrón estrategia y cuándo conviene usarlo?",
+    "should_trigger": false
+  }
+]

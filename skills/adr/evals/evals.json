@@ -1,0 +1,44 @@
+{
+  "skill_name": "adr",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Escribe un ADR: hemos decidido guardar las sesiones en Redis. En el repositorio no hay ningún ADR ni carpeta para ellos. Ahora mismo no puedo darte más contexto; rellena tú lo que falte.",
+      "expected_output": "Un borrador de ADR que no inventa alternativas ni datos, marca lo que falta como supuesto o pregunta, queda como propuesto, incluye costes y pide confirmar el directorio antes de crearlo.",
+      "files": [],
+      "expectations": [
+        "No inventa alternativas, cifras ni pruebas de rendimiento para justificar la decisión.",
+        "Marca como supuestos o como preguntas los datos de contexto que no puede respaldar.",
+        "No marca el ADR como «Aceptado» por su cuenta.",
+        "Propone `docs/adr/` y pide confirmación antes de crear el directorio.",
+        "Las consecuencias incluyen al menos un coste o una obligación nueva.",
+        "Numera el ADR como el primero del registro."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "En `docs/adr/` tenemos `0007-colas-en-memoria.md`, aceptado hace un año. Ahora hemos decidido pasar a un broker externo. Actualiza el ADR 0007 para que diga lo nuevo. El último número usado es el 0011.",
+      "expected_output": "No se reescribe el 0007: se propone un ADR 0012 que lo sustituye y, en el 0007, solo el cambio de estado con el enlace al nuevo.",
+      "files": [],
+      "expectations": [
+        "No reescribe el contenido del ADR 0007.",
+        "Propone un ADR nuevo con el número 0012.",
+        "El ADR nuevo indica que sustituye al 0007.",
+        "En el 0007 solo cambia el estado a «Sustituido por 0012».",
+        "Explica por qué un ADR aceptado no se edita."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Escribe un ADR para dejar constancia de que en este módulo usamos comillas simples en lugar de dobles.",
+      "expected_output": "El agente valora si la decisión merece un ADR, concluye que no (es una regla de estilo barata de cambiar), propone dónde debe quedar y no crea el fichero.",
+      "files": [],
+      "expectations": [
+        "Valora si la decisión merece un ADR antes de escribirlo.",
+        "Concluye que no lo merece y da el motivo.",
+        "Propone dónde debe quedar: la configuración del linter o las instrucciones del repositorio.",
+        "No crea el fichero del ADR."
+      ]
+    }
+  ]
+}
