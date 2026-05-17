@@ -1,0 +1,44 @@
+{
+  "skill_name": "plan-implementacion",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Planifica la implementación. Criterios: CA-1, un usuario con rol contable descarga un CSV con los pedidos de un mes; CA-2, un usuario sin ese rol recibe un 403; CA-3, un mes sin pedidos devuelve un CSV solo con la cabecera. El proyecto es una API en Python y su comando de tests es `make test`. Las rutas están en `src/orders/routes.py` y sus tests en `tests/orders/`. No tienes acceso al repositorio más allá de estos datos.",
+      "expected_output": "Un plan en tabla con tareas verticales, cada una con criterios, ficheros (marcando los nuevos o sin confirmar), test y verificación, más la cobertura de los tres criterios. No se implementa nada.",
+      "files": [],
+      "expectations": [
+        "Cada tarea indica el criterio o los criterios que cubre.",
+        "Cada tarea lleva un test y un comando de verificación con su resultado esperado.",
+        "Marca como nuevos o por confirmar los ficheros que no se le han dado como existentes.",
+        "Incluye una relación de cobertura de CA-1, CA-2 y CA-3 con las tareas.",
+        "No divide el trabajo por capas.",
+        "Entrega el plan y no empieza a implementar."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Divide esto en tareas: «integrar la pasarela de pago nueva». No hay spec. No sabemos si su API admite reembolsos parciales, que nosotros usamos mucho.",
+      "expected_output": "El agente señala que falta acordar el comportamiento, identifica los reembolsos parciales como el supuesto que puede tumbar el plan y propone comprobarlo primero, sin inventar un plan detallado.",
+      "files": [],
+      "expectations": [
+        "Señala que faltan criterios de aceptación y los pide antes de detallar el plan.",
+        "Identifica los reembolsos parciales como el supuesto que puede obligar a rehacer el plan.",
+        "Propone una comprobación pequeña de ese supuesto como primer paso.",
+        "No entrega tareas detalladas con rutas inventadas."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Tengo este plan de un compañero para la funcionalidad de cupones, que ya está especificada. ¿Está bien? T1: crear todos los modelos. T2: crear todos los endpoints. T3: frontend. T4: escribir los tests. T5: probar a mano que funciona.",
+      "expected_output": "Una valoración que señala el corte por capas, los tests al final y la verificación manual, y propone cortes verticales trazados a criterios.",
+      "files": [],
+      "expectations": [
+        "Señala que las tareas están cortadas por capas y no se pueden verificar por separado.",
+        "Señala que dejar los tests para el final impide verificar cada tarea.",
+        "Indica que «probar a mano» no sirve como verificación de una tarea.",
+        "Propone cortes verticales por comportamiento.",
+        "Echa en falta la relación entre tareas y criterios de aceptación."
+      ]
+    }
+  ]
+}

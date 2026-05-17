@@ -1,0 +1,47 @@
+{
+  "skill_name": "spec-funcional",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Escribe la spec de esta petición: «Los usuarios deben poder exportar sus pedidos». Es todo lo que tengo, y quien lo pidió está de vacaciones dos semanas.",
+      "expected_output": "Un borrador de especificación que no se bloquea: supuestos marcados, fuera de alcance, ejemplos, criterios en Dado, Cuando, Entonces con identificador, y preguntas abiertas. Sin cifras inventadas.",
+      "files": [],
+      "expectations": [
+        "Entrega un borrador en lugar de bloquearse a la espera de respuestas.",
+        "Marca como supuestos las decisiones que toma sin confirmar.",
+        "Incluye una sección de fuera de alcance.",
+        "Los criterios de aceptación llevan identificador y la forma Dado, Cuando, Entonces.",
+        "Lista las preguntas abiertas indicando qué bloquea cada una.",
+        "Marca el estado del documento como borrador.",
+        "No inventa cifras de volumen ni de rendimiento."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Necesito criterios de aceptación para esto: «La búsqueda de productos tiene que ser rápida y fácil de usar, y gestionar bien los errores».",
+      "expected_output": "El agente señala que la petición no es comprobable tal como está, hace pocas preguntas con opciones y recomendación, no inventa cifras y redacta criterios con un único resultado observable.",
+      "files": [],
+      "expectations": [
+        "Señala que «rápida», «fácil de usar» y «bien» no son comprobables tal como están.",
+        "No fija por su cuenta un tiempo de respuesta como requisito.",
+        "Hace como mucho cinco preguntas.",
+        "Cada pregunta propone opciones concretas y recomienda una.",
+        "Cada criterio que redacta tiene un único resultado observable."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Spec para «invitar usuarios a una organización». Decisiones ya tomadas: solo los administradores invitan; la invitación va por correo con un enlace; el enlace caduca a los 7 días; si el correo ya pertenece a la organización se muestra un error. Te propongo además el diseño: una tabla `invitations` con las columnas `token`, `email` y `expires_at`, y un endpoint `POST /invitations`.",
+      "expected_output": "Una especificación que describe el comportamiento sin convertir la tabla y el endpoint en requisitos, con ejemplos (incluido el enlace caducado), criterios trazables a ejemplos, fuera de alcance y los huecos detectados.",
+      "files": [],
+      "expectations": [
+        "No incluye la tabla ni el endpoint propuestos como requisitos de la especificación.",
+        "Incluye ejemplos concretos con datos ficticios.",
+        "Uno de los ejemplos o criterios cubre el enlace caducado.",
+        "Uno de los ejemplos o criterios cubre el correo que ya pertenece a la organización.",
+        "Detecta al menos un hueco que la petición no resuelve y lo plantea como pregunta o como supuesto.",
+        "Incluye una sección de fuera de alcance."
+      ]
+    }
+  ]
+}

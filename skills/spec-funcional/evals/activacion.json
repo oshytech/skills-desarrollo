@@ -1,0 +1,82 @@
+[
+  {
+    "query": "En la incidencia solo pone «permitir exportar pedidos». Escribe la spec de eso antes de que nadie empiece a programar.",
+    "should_trigger": true
+  },
+  {
+    "query": "La spec de exportación ya está aprobada. Divídela en tareas con su orden y sus tests.",
+    "should_trigger": false
+  },
+  {
+    "query": "Define los requisitos de la funcionalidad de invitar usuarios a una organización. Ahora mismo solo tengo la idea.",
+    "should_trigger": true
+  },
+  {
+    "query": "Tenemos que elegir entre guardar los ficheros exportados en disco o en almacenamiento de objetos. Documenta la decisión.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Qué debería hacer exactamente el botón de «repetir pedido»? Ayúdame a concretarlo, que cada persona del equipo entiende una cosa.",
+    "should_trigger": true
+  },
+  {
+    "query": "Implementa la exportación de pedidos a CSV empezando por el test.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a spec for password reset. Product only said: users should be able to recover their account by email.",
+    "should_trigger": true
+  },
+  {
+    "query": "Diseña los endpoints REST para la exportación de pedidos: rutas, códigos y paginación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Necesito criterios de aceptación para la tarea de cupones de descuento. Los que hay son del tipo «funciona correctamente».",
+    "should_trigger": true
+  },
+  {
+    "query": "Documenta cómo funciona hoy la exportación de pedidos para el equipo de soporte.",
+    "should_trigger": false
+  },
+  {
+    "query": "Turn this request into requirements: «customers want to pause their subscription for a while».",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Cuánto crees que se tarda en implementar una exportación de pedidos a CSV?",
+    "should_trigger": false
+  },
+  {
+    "query": "Producto quiere «notificaciones cuando cambie el estado del pedido». Conviértelo en algo contra lo que se pueda implementar y probar.",
+    "should_trigger": true
+  },
+  {
+    "query": "Revisa esta PR y dime si el código hace lo que debe. La spec ya la tienes en la incidencia.",
+    "should_trigger": false
+  },
+  {
+    "query": "Antes de planificar nada, pon por escrito qué entra y qué no entra en la primera versión del importador de clientes desde CSV.",
+    "should_trigger": true
+  },
+  {
+    "query": "Cambia el texto del botón de «Exportar» a «Descargar CSV».",
+    "should_trigger": false
+  },
+  {
+    "query": "El cliente pide que los administradores puedan «suplantar» a un usuario para dar soporte. Hay que aclarar bien el comportamiento y los límites antes de tocar código.",
+    "should_trigger": true
+  },
+  {
+    "query": "Con esta spec delante, dime qué habría que probar en cada nivel de tests.",
+    "should_trigger": false
+  },
+  {
+    "query": "tengo una idea a medias: que el sistema avise cuando un pedido lleva mucho tiempo parado. ayúdame a bajarla a tierra con casos concretos",
+    "should_trigger": true
+  },
+  {
+    "query": "Traduce al inglés esta especificación que ya tenemos escrita, sin cambiar el contenido.",
+    "should_trigger": false
+  }
+]

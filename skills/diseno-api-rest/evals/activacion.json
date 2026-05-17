@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Diseña los endpoints para gestionar pedidos: crear, consultar, listar con filtros y cancelar.",
+    "should_trigger": true
+  },
+  {
+    "query": "Documenta la API de pedidos tal como está hoy, para los integradores.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Cómo modelo esta API? Tengo clientes, suscripciones y pausas de suscripción, y no sé si la pausa es un recurso o una acción.",
+    "should_trigger": true
+  },
+  {
+    "query": "Implementa el controlador de `POST /orders` con su validación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Revisa el diseño de esta API antes de que la implementemos. Te paso la lista de rutas con sus métodos.",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Tiene algún agujero de seguridad este endpoint? Devuelve el perfil a partir de un identificador que viene en el cuerpo.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Este cambio rompe a los clientes? Queremos que `status` deje de ser un booleano y pase a ser un texto con tres valores.",
+    "should_trigger": true
+  },
+  {
+    "query": "Diseña el esquema GraphQL para pedidos y clientes.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design this REST API for a booking system: rooms, reservations and availability search.",
+    "should_trigger": true
+  },
+  {
+    "query": "Añade la columna `status` a la tabla de pedidos sin parar el servicio.",
+    "should_trigger": false
+  },
+  {
+    "query": "Review these endpoints. Something feels off about `POST /getReport` and `GET /orders/delete/{id}`.",
+    "should_trigger": true
+  },
+  {
+    "query": "El `GET /orders` devuelve un 500 de vez en cuando. Averigua por qué.",
+    "should_trigger": false
+  },
+  {
+    "query": "Necesito definir cómo devolvemos los errores en la API nueva. Ahora cada endpoint lo hace a su manera.",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué diferencia hay entre PUT y PATCH? Solo quiero la explicación.",
+    "should_trigger": false
+  },
+  {
+    "query": "El listado de facturas va a crecer mucho. ¿Qué paginación le ponemos y cómo afecta a los clientes que ya lo consumen?",
+    "should_trigger": true
+  },
+  {
+    "query": "Define qué debe hacer la cancelación de pedidos desde el punto de vista del usuario, con criterios de aceptación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Los clientes reintentan el `POST /payments` cuando hay un timeout y a veces cobramos dos veces. ¿Cómo debería ser el contrato para evitarlo?",
+    "should_trigger": true
+  },
+  {
+    "query": "Hemos decidido usar REST y no gRPC entre servicios. Deja constancia de la decisión.",
+    "should_trigger": false
+  },
+  {
+    "query": "Vamos a sacar la v2 de la API de envíos. Ayúdame a decidir qué cambia, qué se mantiene y cómo convive con la v1.",
+    "should_trigger": true
+  },
+  {
+    "query": "Genera un cliente en TypeScript a partir de nuestro fichero OpenAPI.",
+    "should_trigger": false
+  }
+]

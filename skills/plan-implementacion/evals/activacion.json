@@ -1,0 +1,82 @@
+[
+  {
+    "query": "La spec de exportación de pedidos está aprobada. Planifica la implementación antes de que empecemos.",
+    "should_trigger": true
+  },
+  {
+    "query": "Solo tengo la frase «permitir exportar pedidos». Concreta qué debe hacer antes de que planifiquemos nada.",
+    "should_trigger": false
+  },
+  {
+    "query": "Divide esto en tareas: hay que añadir autenticación de doble factor y ya tenemos los criterios de aceptación en la incidencia.",
+    "should_trigger": true
+  },
+  {
+    "query": "El plan está aprobado. Implementa la tarea T-3.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Por dónde empiezo? Tengo claro lo que tiene que hacer el importador de clientes, pero toca cuatro módulos y no sé en qué orden ir.",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Cuántas horas nos llevará el módulo de reembolsos? Necesito una estimación para el cliente.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write an implementation plan for the subscription pause feature. The spec is in docs/specs/pause.md.",
+    "should_trigger": true
+  },
+  {
+    "query": "Reparte estas doce tareas entre las cuatro personas del equipo según su carga de trabajo.",
+    "should_trigger": false
+  },
+  {
+    "query": "Break this down into tasks small enough to review one by one. It's the notifications spec we agreed on yesterday.",
+    "should_trigger": true
+  },
+  {
+    "query": "Hazme un plan de pruebas del módulo de reembolsos: qué se prueba en cada nivel.",
+    "should_trigger": false
+  },
+  {
+    "query": "Necesito un plan de trabajo para pasar el envío de correos al nuevo proveedor. El comportamiento no cambia y está todo especificado.",
+    "should_trigger": true
+  },
+  {
+    "query": "Planifica cómo renombrar la columna `fullname` sin parar el servicio.",
+    "should_trigger": false
+  },
+  {
+    "query": "Vamos a repartir esta funcionalidad entre tres agentes. Prepara las tareas de forma que cada una se pueda hacer y verificar por separado.",
+    "should_trigger": true
+  },
+  {
+    "query": "Hay que decidir si los reembolsos van en el servicio de pagos o en uno nuevo. Documenta las opciones y la decisión.",
+    "should_trigger": false
+  },
+  {
+    "query": "Tenemos los criterios de aceptación del módulo de reembolsos. Conviértelos en pasos de implementación, con lo más arriesgado al principio.",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepara el roadmap del producto para los próximos dos trimestres.",
+    "should_trigger": false
+  },
+  {
+    "query": "Antes de tocar código quiero ver el plan: qué ficheros cambian, en qué orden y cómo comprobamos cada paso. La funcionalidad es la de cupones, ya especificada.",
+    "should_trigger": true
+  },
+  {
+    "query": "Añade un campo `notes` opcional al formulario de pedido.",
+    "should_trigger": false
+  },
+  {
+    "query": "esta tarea es enorme (reescribir el cálculo de envíos según la spec nueva). trocéala para que no acabe siendo una PR de 3000 líneas",
+    "should_trigger": true
+  },
+  {
+    "query": "Limpia este módulo en pasos pequeños sin cambiar su comportamiento.",
+    "should_trigger": false
+  }
+]

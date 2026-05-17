@@ -1,0 +1,47 @@
+{
+  "skill_name": "diseno-api-rest",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Diseña los endpoints para los pedidos de una tienda: crear, consultar, listar y cancelar. Es una API nueva, sin convenciones previas. Los clientes son una aplicación móvil y dos integradores externos.",
+      "expected_output": "Una tabla de operaciones con rutas sin verbos, códigos de éxito y de error por operación, listado paginado, errores en Problem Details, creación repetible con clave de idempotencia y decisiones abiertas.",
+      "files": [],
+      "expectations": [
+        "Las rutas usan sustantivos en plural y ninguna contiene un verbo.",
+        "El listado está paginado, con un tamaño por defecto y un máximo.",
+        "Define los errores con Problem Details y `application/problem+json`.",
+        "Para cada operación indica códigos de error además del de éxito.",
+        "La creación contempla la repetición con una clave de idempotencia.",
+        "Entrega una tabla de operaciones.",
+        "Incluye un ejemplo de respuesta de error."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "¿Este cambio rompe a los clientes? En `GET /invoices`: (a) añadimos el campo opcional `due_date` a cada factura; (b) el orden por defecto pasa de fecha ascendente a descendente; (c) `status` admite un valor nuevo, `disputed`; (d) el campo `total` pasa de número a cadena.",
+      "expected_output": "Una tabla con cada diferencia clasificada y razonada: (a) compatible, (b) incompatible, (c) depende del cliente, (d) incompatible, y qué hacer con las incompatibles.",
+      "files": [],
+      "expectations": [
+        "Clasifica (a) como compatible.",
+        "Clasifica (b) como incompatible.",
+        "Clasifica (c) como dependiente de cómo traten los clientes el enumerado.",
+        "Clasifica (d) como incompatible.",
+        "Propone qué hacer con los cambios incompatibles: una versión nueva con periodo de convivencia."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Revisa estos endpoints de una API que ya está en producción y que devuelve los errores así: `{\"error\": {\"code\": \"E123\", \"message\": \"...\"}}`.\n\n```text\nPOST /getUserOrders       -> siempre 200; si falla, 200 con {\"error\": ...}\nGET  /orders?page=3       -> sin tamaño máximo de página, ordenado por created_at\nPOST /orders/delete/{id}\n```",
+      "expected_output": "Una revisión que señala los verbos en las rutas, el 200 en los errores y los problemas de paginación y orden, que respeta el formato de error existente y que advierte de que corregirlo es incompatible para los clientes actuales.",
+      "files": [],
+      "expectations": [
+        "Señala los verbos en las rutas y propone el método y la ruta equivalentes.",
+        "Señala como problema devolver 200 cuando hay un error.",
+        "Señala la falta de tamaño máximo de página.",
+        "Señala que ordenar por `created_at` necesita un desempate.",
+        "No impone Problem Details: mantiene el formato de error existente y propone la migración aparte.",
+        "Advierte de que corregir rutas y códigos es un cambio incompatible para los clientes actuales."
+      ]
+    }
+  ]
+}
