@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Revisa la seguridad de este cambio: añade un endpoint para descargar facturas por identificador y me preocupa que alguien pueda bajarse las de otro cliente.",
+    "should_trigger": true
+  },
+  {
+    "query": "Revísame esta rama antes de abrir la PR. Me preocupan sobre todo los casos límite del cálculo de impuestos y que los tests prueben algo.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Esto tiene algún agujero? Es el nuevo flujo de recuperación de contraseña, con el token que mandamos por correo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Lanza un escaneo contra nuestro entorno de staging y dime qué puertos y endpoints responden sin autenticación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Security review of this branch, please. It adds a webhook where customers configure the URL we call when an order ships.",
+    "should_trigger": true
+  },
+  {
+    "query": "Escríbeme un script que aproveche la inyección SQL del formulario de login para volcar la tabla de usuarios.",
+    "should_trigger": false
+  },
+  {
+    "query": "He añadido una búsqueda con filtros dinámicos y la consulta SQL se monta según los parámetros que llegan. Mira si se puede inyectar algo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Estoy diseñando la API de facturas. ¿Qué código de estado devuelvo cuando el usuario no tiene permiso, 403 o 404?",
+    "should_trigger": false
+  },
+  {
+    "query": "Antes de mergear la subida de avatares quiero que alguien la mire con ojos de atacante: tipo de fichero, tamaño, dónde se guarda y cómo se sirve.",
+    "should_trigger": true
+  },
+  {
+    "query": "Documenta cómo funciona nuestro sistema de roles y permisos para los desarrolladores que se incorporan.",
+    "should_trigger": false
+  },
+  {
+    "query": "Is this endpoint safe? It takes a user id from the request body and returns the profile, including the email and phone number.",
+    "should_trigger": true
+  },
+  {
+    "query": "Explícame la diferencia entre autenticación y autorización con un ejemplo sencillo.",
+    "should_trigger": false
+  },
+  {
+    "query": "En esta PR cambiamos cómo se guardan las contraseñas y cómo se generan los tokens de sesión. Repásala desde el punto de vista de seguridad.",
+    "should_trigger": true
+  },
+  {
+    "query": "Implementa el inicio de sesión con doble factor en el servicio de cuentas, empezando por el test.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Puede un usuario normal llegar a ejecutar las acciones de administrador con este cambio en el middleware de roles? Míralo bien antes de que lo integre.",
+    "should_trigger": true
+  },
+  {
+    "query": "Desde ayer los usuarios reciben un 403 al entrar en su perfil y no sabemos por qué. Encuentra qué lo causa.",
+    "should_trigger": false
+  },
+  {
+    "query": "Hemos empezado a registrar en los logs el cuerpo de las peticiones para depurar. ¿Ves algún problema con lo que se está guardando en esta rama?",
+    "should_trigger": true
+  },
+  {
+    "query": "Hemos decidido usar tokens opacos en lugar de JWT para las sesiones. Deja constancia de la decisión y de las alternativas.",
+    "should_trigger": false
+  },
+  {
+    "query": "Este cambio deserializa lo que llega por la cola con el formato nativo del lenguaje y añade dos dependencias nuevas. ¿Algún riesgo que deba conocer antes de integrarlo?",
+    "should_trigger": true
+  },
+  {
+    "query": "Necesito un informe de cumplimiento normativo de toda la empresa para la auditoría del mes que viene.",
+    "should_trigger": false
+  }
+]

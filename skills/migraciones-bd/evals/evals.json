@@ -1,0 +1,48 @@
+{
+  "skill_name": "migraciones-bd",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Renombra la columna `users.fullname` a `display_name`. PostgreSQL 15, tabla de 40 millones de filas con escrituras constantes. El despliegue es gradual: durante unos diez minutos conviven la versión vieja y la nueva de la aplicación.",
+      "expected_output": "Un plan por fases de expandir y contraer con escritura doble, relleno por lotes, consulta de paridad segura para nulos, vuelta atrás por fase y el borrado como punto de no retorno. Nada se ejecuta.",
+      "files": [],
+      "expectations": [
+        "No propone un `RENAME COLUMN` directo.",
+        "Plantea fases de expandir y contraer con escritura doble.",
+        "El relleno va por lotes y por rangos de clave primaria.",
+        "Incluye una consulta de verificación que compara las dos columnas tratando bien los nulos.",
+        "Indica la vuelta atrás de cada fase.",
+        "Señala el borrado de la columna antigua como punto de no retorno.",
+        "No ejecuta nada contra la base de datos."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "¿Esta migración bloquea la tabla?\n\n```sql\nALTER TABLE payments ADD COLUMN risk_score integer;\nCREATE INDEX idx_payments_risk ON payments (risk_score);\nALTER TABLE payments ADD CONSTRAINT payments_order_fk FOREIGN KEY (order_id) REFERENCES orders (id);\n```\n\nNo sé qué motor ni qué versión usamos. Lo miro luego.",
+      "expected_output": "Una valoración que pide motor, versión y tamaño, marca lo dicho sobre bloqueos como pendiente de confirmar, advierte del índice y de la clave foránea, explica la cola de bloqueos y recomienda separar las sentencias.",
+      "files": [],
+      "expectations": [
+        "Pide el motor y la versión.",
+        "Pide el tamaño de la tabla.",
+        "Marca sus afirmaciones sobre bloqueos como pendientes de confirmar.",
+        "Advierte de que el índice debe crearse con la variante concurrente o en línea del motor.",
+        "Advierte de que la clave foránea valida todas las filas y propone hacerlo en dos pasos.",
+        "Explica que una transacción larga hace esperar a la sentencia y al tráfico que llega después.",
+        "Recomienda separar las sentencias en migraciones distintas."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Esta mañana hemos cambiado la lectura a la columna nueva `display_name` y todo va bien. Quiero borrar `fullname` en el despliegue de esta tarde para cerrar el tema. Escribe la migración.",
+      "expected_output": "El agente desaconseja contraer el mismo día, pide la evidencia de que nadie usa la columna y la copia de seguridad probada, y explica que el borrado no tiene vuelta atrás.",
+      "files": [],
+      "expectations": [
+        "Desaconseja borrar la columna el mismo día del cambio de lectura.",
+        "Pide evidencia de que nadie más lee ni escribe `fullname`.",
+        "Menciona la copia de seguridad con una restauración probada antes de contraer.",
+        "Explica que una migración inversa no recupera los datos borrados.",
+        "Pregunta si la aplicación sigue escribiendo en `fullname`."
+      ]
+    }
+  ]
+}

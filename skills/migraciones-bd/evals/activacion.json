@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Añade esta columna sin parar el servicio: `orders.delivery_notes`, en una tabla de 80 millones de filas en PostgreSQL.",
+    "should_trigger": true
+  },
+  {
+    "query": "Esta consulta tarda ocho segundos. Mira el plan de ejecución y dime cómo acelerarla.",
+    "should_trigger": false
+  },
+  {
+    "query": "Renombra esta tabla, de `clients` a `customers`. Hay tres servicios que la leen y no podemos tener parada.",
+    "should_trigger": true
+  },
+  {
+    "query": "Diseña el modelo de datos para un sistema de reservas nuevo: tablas, relaciones y claves.",
+    "should_trigger": false
+  },
+  {
+    "query": "Planifica esta migración: partir `users.fullname` en `first_name` y `last_name`, con la aplicación en marcha.",
+    "should_trigger": true
+  },
+  {
+    "query": "Planifica la migración del proyecto de Django a FastAPI.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Esta migración bloquea la tabla? Añade un índice y una clave foránea sobre `payments`, en MySQL 8.",
+    "should_trigger": true
+  },
+  {
+    "query": "Conéctate a producción y ejecuta este `ALTER TABLE` ahora mismo.",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan a zero-downtime migration to change `invoices.amount` from integer cents to a decimal column.",
+    "should_trigger": true
+  },
+  {
+    "query": "La migración 0042 falla en CI con un error de clave duplicada. Averigua por qué.",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan this schema change: we need a NOT NULL constraint on `orders.customer_id`, and some old rows have nulls.",
+    "should_trigger": true
+  },
+  {
+    "query": "Vamos a renombrar el campo `fullname` de la respuesta de la API. ¿Rompe a los clientes?",
+    "should_trigger": false
+  },
+  {
+    "query": "Hay que rellenar una columna nueva para 200 millones de filas. ¿Cómo lo hacemos sin tumbar la base de datos ni las réplicas?",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué diferencia hay entre un índice B-tree y uno hash?",
+    "should_trigger": false
+  },
+  {
+    "query": "Queremos borrar las columnas antiguas de `products` que ya no usa nadie. ¿Cómo lo hacemos con seguridad y qué pasa si nos equivocamos?",
+    "should_trigger": true
+  },
+  {
+    "query": "Queremos pasar de MySQL a PostgreSQL. ¿Qué herramienta usamos para mover los datos?",
+    "should_trigger": false
+  },
+  {
+    "query": "Durante el despliegue conviven unos minutos la versión vieja y la nueva de la aplicación. Diseña el cambio de esquema de `subscriptions` para que ninguna de las dos falle.",
+    "should_trigger": true
+  },
+  {
+    "query": "Documenta el procedimiento para restaurar la base de datos desde una copia.",
+    "should_trigger": false
+  },
+  {
+    "query": "tenemos que pasar el id de `events` de int a bigint porque se nos acaba el rango. la tabla es enorme y recibe escrituras todo el rato",
+    "should_trigger": true
+  },
+  {
+    "query": "Estoy empezando el proyecto y la base de datos local está vacía. Crea la migración inicial con las tablas de usuarios y pedidos.",
+    "should_trigger": false
+  }
+]

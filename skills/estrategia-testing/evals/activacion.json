@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Tenemos 1.200 tests y aun así se nos escapan fallos a producción cada dos semanas. ¿Qué deberíamos testear que no estemos testeando?",
+    "should_trigger": true
+  },
+  {
+    "query": "Añade la regla de envío gratis a partir de 50 euros empezando por el test que falla.",
+    "should_trigger": false
+  },
+  {
+    "query": "Revisa nuestra cobertura en el módulo de facturación y dime qué huecos importan de verdad. No quiero subir el porcentaje por subirlo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe un test unitario para la función `parse_date` que cubra el caso del 29 de febrero.",
+    "should_trigger": false
+  },
+  {
+    "query": "Los tests no nos dan confianza: la suite tarda 40 minutos y falla de forma aleatoria. Necesito un plan para enderezar esto.",
+    "should_trigger": true
+  },
+  {
+    "query": "El test `test_refund_partial` falla en CI y en local pasa. Averigua por qué.",
+    "should_trigger": false
+  },
+  {
+    "query": "We're about to rewrite the checkout flow. What should we test at each level before we start, and what is missing today?",
+    "should_trigger": true
+  },
+  {
+    "query": "Revisa esta PR y dime si los tests que trae prueban algo o solo recorren el código.",
+    "should_trigger": false
+  },
+  {
+    "query": "Hazme un plan de pruebas para el servicio de notificaciones: qué va en unitarios, qué en integración y qué en extremo a extremo.",
+    "should_trigger": true
+  },
+  {
+    "query": "Los tests de este módulo tienen muchísima duplicación en la preparación. Límpialos sin cambiar lo que comprueban.",
+    "should_trigger": false
+  },
+  {
+    "query": "Heredamos un proyecto sin apenas tests. ¿Por dónde empezamos a cubrirlo, si solo tenemos dos semanas?",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué es la pirámide de tests? Explícamelo en dos párrafos, que tengo que contárselo a un compañero.",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a test strategy for this repo. We have unit tests everywhere but nothing that touches the real database.",
+    "should_trigger": true
+  },
+  {
+    "query": "Configura la medición de cobertura en el pipeline y haz que falle por debajo del 80 %.",
+    "should_trigger": false
+  },
+  {
+    "query": "En el equipo discutimos si cada PR debe traer tests de integración o basta con unitarios. Mira cómo está el proyecto y propón una regla razonada.",
+    "should_trigger": true
+  },
+  {
+    "query": "Tengo la spec del nuevo módulo de reembolsos. Divídela en tareas con su test y su comando de verificación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Tenemos demasiados tests de extremo a extremo y son los que siempre se rompen. ¿Cuáles sobran y qué habría que bajar de nivel?",
+    "should_trigger": true
+  },
+  {
+    "query": "Documenta en la guía de contribución cómo se ejecutan los tests de integración en local.",
+    "should_trigger": false
+  },
+  {
+    "query": "Antes de migrar la pasarela de pago quiero saber qué riesgos tenemos sin cubrir en ese flujo y en qué orden atacarlos.",
+    "should_trigger": true
+  },
+  {
+    "query": "Lanza la suite y pásame la lista de los diez tests que más tardan.",
+    "should_trigger": false
+  }
+]

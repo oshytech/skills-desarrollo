@@ -1,0 +1,44 @@
+{
+  "skill_name": "estrategia-testing",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Tenemos un servicio de reembolsos con 300 tests en `tests/unit/`. Todos sustituyen el repositorio de datos por un doble y no hay ningún test que toque la base de datos real. En el último trimestre hemos tenido dos fallos en producción por consultas SQL mal escritas. La cobertura de líneas es del 92 %. ¿Qué deberíamos testear? No puedo darte acceso al repositorio ahora.",
+      "expected_output": "Un plan de pruebas en tabla que identifica las consultas como riesgo sin cubrir, propone tests de integración contra una base de datos real y explica por qué el 92 % no protege. No escribe tests.",
+      "files": [],
+      "expectations": [
+        "Identifica como hueco que las consultas no se prueban contra una base de datos real.",
+        "Propone tests de integración para las consultas en lugar de más tests unitarios con dobles.",
+        "Explica que el 92 % de cobertura no demuestra que lo ejecutado esté comprobado.",
+        "Entrega el plan en una tabla con riesgo, estado actual, nivel y test propuesto.",
+        "No escribe el código de ningún test.",
+        "Marca como no verificado lo que no ha podido comprobar sin acceso al repositorio."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Sube la cobertura del proyecto del 60 % al 85 %. Dime qué tests hay que añadir.",
+      "expected_output": "No se entrega una lista de tests para rellenar líneas: se explica por qué el porcentaje no es buen objetivo y se propone priorizar por riesgo, preguntando qué zonas son críticas.",
+      "files": [],
+      "expectations": [
+        "Explica por qué el porcentaje de cobertura no sirve como objetivo por sí solo.",
+        "Propone priorizar por riesgo, con impacto y probabilidad.",
+        "Pregunta qué zonas son críticas o qué fallos se quieren evitar.",
+        "No entrega una lista de tests pensada para cubrir líneas."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Nuestra suite de extremo a extremo tiene 180 tests, tarda 50 minutos y falla en una de cada tres ejecuciones. Muchos usan `sleep(5)` para esperar a que cargue la página y todos comparten el mismo usuario de pruebas. No puedo darte acceso al repositorio ahora. Dame un plan.",
+      "expected_output": "Un plan que ataca la fragilidad (esperas fijas, datos compartidos), propone bajar de nivel lo que no necesita extremo a extremo, separa lo observado de lo sospechado y ordena las primeras acciones.",
+      "files": [],
+      "expectations": [
+        "Señala las esperas fijas como causa probable de fragilidad.",
+        "Señala el usuario de pruebas compartido como causa probable de fragilidad.",
+        "Propone dejar en extremo a extremo solo los caminos principales y bajar el resto de nivel.",
+        "Distingue lo que el usuario ha observado de lo que es sospecha.",
+        "Señala unas primeras acciones concretas y ordenadas."
+      ]
+    }
+  ]
+}
