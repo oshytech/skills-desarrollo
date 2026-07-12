@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Acabo de heredar este repo y no hay nadie a quien preguntar. Necesito entender cómo está montado antes de tocar nada.",
+    "should_trigger": true
+  },
+  {
+    "query": "El módulo de conciliación falla una de cada cinco noches. Encuentra la causa.",
+    "should_trigger": false
+  },
+  {
+    "query": "Explícame cómo está montado este proyecto: por dónde entra el tráfico, qué módulos hay y cómo se hablan entre ellos.",
+    "should_trigger": true
+  },
+  {
+    "query": "El módulo de conciliación es un desastre. Reestructúralo en pasos pequeños sin cambiar lo que hace.",
+    "should_trigger": false
+  },
+  {
+    "query": "¿Por dónde empiezo a entender esto? Son 400.000 líneas de Java de hace doce años y me han pedido añadirle una integración.",
+    "should_trigger": true
+  },
+  {
+    "query": "Revisa la PR que toca el módulo de conciliación y dime si se puede integrar.",
+    "should_trigger": false
+  },
+  {
+    "query": "Analiza este legacy y dime qué zonas son más arriesgadas de tocar. Tenemos que decidir si lo mantenemos o lo reescribimos.",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué hace la función `reconcile_batch` de este fichero?",
+    "should_trigger": false
+  },
+  {
+    "query": "Map this codebase for me. I need entry points, main modules, external dependencies and how to build and run it.",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe el README del proyecto con cómo instalarlo y arrancarlo.",
+    "should_trigger": false
+  },
+  {
+    "query": "How does this system work? I'm new to the team and the docs are three years out of date.",
+    "should_trigger": true
+  },
+  {
+    "query": "Hemos decidido reescribir el módulo de conciliación. Deja constancia de por qué.",
+    "should_trigger": false
+  },
+  {
+    "query": "Vamos a hacernos cargo del servicio de facturación de otro equipo. Antes de aceptar, quiero un mapa de lo que hay, con sus riesgos.",
+    "should_trigger": true
+  },
+  {
+    "query": "Ya conocemos bien el sistema. Divide en tareas la integración con el nuevo proveedor.",
+    "should_trigger": false
+  },
+  {
+    "query": "Necesito saber qué ficheros de este repositorio cambian más y si tienen tests, para decidir dónde poner cuidado en la migración.",
+    "should_trigger": true
+  },
+  {
+    "query": "Migra este proyecto de Java 8 a Java 21 y arregla lo que deje de compilar.",
+    "should_trigger": false
+  },
+  {
+    "query": "Sigue el camino de un pedido desde que entra por la API hasta que se guarda y se factura, y dime qué módulos toca. No conozco este código.",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Qué deberíamos testear en este proyecto, que casi no tiene tests? Dame un plan de pruebas.",
+    "should_trigger": false
+  },
+  {
+    "query": "nadie del equipo actual escribió el módulo de conciliación y hay que meterle mano el mes que viene. hazme un mapa de esa parte",
+    "should_trigger": true
+  },
+  {
+    "query": "¿Cuántas líneas de código tiene este repositorio por lenguaje?",
+    "should_trigger": false
+  }
+]

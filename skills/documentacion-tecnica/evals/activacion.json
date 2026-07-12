@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Escribe el README de este proyecto. Ahora mismo solo tiene el título.",
+    "should_trigger": true
+  },
+  {
+    "query": "Deja constancia de por qué elegimos desplegar en contenedores en lugar de en máquinas virtuales.",
+    "should_trigger": false
+  },
+  {
+    "query": "Documenta este módulo de facturación para quien tenga que integrarse con él: qué expone y cómo se usa.",
+    "should_trigger": true
+  },
+  {
+    "query": "Describe cómo debería funcionar la nueva exportación de pedidos, que aún no existe.",
+    "should_trigger": false
+  },
+  {
+    "query": "Documenta cómo se despliega el servicio, paso a paso, para que pueda hacerlo alguien que no lo ha hecho nunca.",
+    "should_trigger": true
+  },
+  {
+    "query": "Diseña la API pública de facturación: recursos, rutas y errores.",
+    "should_trigger": false
+  },
+  {
+    "query": "Hazme un runbook para cuando se llena el disco del servidor de colas: qué mirar, qué borrar y cuándo parar.",
+    "should_trigger": true
+  },
+  {
+    "query": "Añade comentarios a esta función para explicar qué hace cada bloque.",
+    "should_trigger": false
+  },
+  {
+    "query": "Write the docs for the CLI: every command and flag, with defaults.",
+    "should_trigger": true
+  },
+  {
+    "query": "Acabo de heredar este repositorio y no entiendo nada. Explícame cómo está organizado.",
+    "should_trigger": false
+  },
+  {
+    "query": "Document this API for external developers. The code is the source of truth; the old wiki page is out of date.",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe el mensaje de commit para el cambio del README.",
+    "should_trigger": false
+  },
+  {
+    "query": "El README dice que se arranca con un comando que ya no existe. Actualízalo comprobando qué funciona de verdad.",
+    "should_trigger": true
+  },
+  {
+    "query": "Escribe un artículo para el blog anunciando la nueva versión del producto.",
+    "should_trigger": false
+  },
+  {
+    "query": "Necesito una guía para que un desarrollador nuevo monte el entorno local desde cero y pase los tests el primer día.",
+    "should_trigger": true
+  },
+  {
+    "query": "Redacta la descripción de la PR que actualiza la documentación.",
+    "should_trigger": false
+  },
+  {
+    "query": "Escribe la referencia de las variables de entorno que usa el servicio, con sus valores por defecto. Sácalas del código, no de la wiki.",
+    "should_trigger": true
+  },
+  {
+    "query": "Se ha llenado el disco del servidor de colas. Entra y libera espacio ahora.",
+    "should_trigger": false
+  },
+  {
+    "query": "tenemos que dejar escrito cómo se restaura la base de datos desde una copia. ahora mismo solo lo sabe una persona",
+    "should_trigger": true
+  },
+  {
+    "query": "Traduce el README al inglés sin cambiar el contenido.",
+    "should_trigger": false
+  }
+]
